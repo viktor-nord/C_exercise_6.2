@@ -1,0 +1,17 @@
+C:\Users\KarlssonVik\projects\c#\exercise6_2\bin\Debug\net10.0\exercise6_2.exe
+C:\Users\KarlssonVik\projects\c#\exercise6_2\bin\Debug\net10.0\exercise6_2.deps.json
+C:\Users\KarlssonVik\projects\c#\exercise6_2\bin\Debug\net10.0\exercise6_2.runtimeconfig.json
+C:\Users\KarlssonVik\projects\c#\exercise6_2\bin\Debug\net10.0\exercise6_2.dll
+C:\Users\KarlssonVik\projects\c#\exercise6_2\bin\Debug\net10.0\exercise6_2.pdb
+C:\Users\KarlssonVik\projects\c#\exercise6_2\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\KarlssonVik\projects\c#\exercise6_2\obj\Debug\net10.0\exercise6_2.csproj.AssemblyReference.cache
+C:\Users\KarlssonVik\projects\c#\exercise6_2\obj\Debug\net10.0\exercise6_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KarlssonVik\projects\c#\exercise6_2\obj\Debug\net10.0\exercise6_2.AssemblyInfoInputs.cache
+C:\Users\KarlssonVik\projects\c#\exercise6_2\obj\Debug\net10.0\exercise6_2.AssemblyInfo.cs
+C:\Users\KarlssonVik\projects\c#\exercise6_2\obj\Debug\net10.0\exercise6_2.csproj.CoreCompileInputs.cache
+C:\Users\KarlssonVik\projects\c#\exercise6_2\obj\Debug\net10.0\exercise.AE0F1ED7.Up2Date
+C:\Users\KarlssonVik\projects\c#\exercise6_2\obj\Debug\net10.0\exercise6_2.dll
+C:\Users\KarlssonVik\projects\c#\exercise6_2\obj\Debug\net10.0\refint\exercise6_2.dll
+C:\Users\KarlssonVik\projects\c#\exercise6_2\obj\Debug\net10.0\exercise6_2.pdb
+C:\Users\KarlssonVik\projects\c#\exercise6_2\obj\Debug\net10.0\exercise6_2.genruntimeconfig.cache
+C:\Users\KarlssonVik\projects\c#\exercise6_2\obj\Debug\net10.0\ref\exercise6_2.dll

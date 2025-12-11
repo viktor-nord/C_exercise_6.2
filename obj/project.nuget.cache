@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "t1d/IypH5rU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\KarlssonVik\\projects\\c#\\exercise6_2\\exercise6_2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\KarlssonVik\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
